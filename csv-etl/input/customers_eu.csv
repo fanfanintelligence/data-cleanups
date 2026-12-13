@@ -1,0 +1,13 @@
+kunde_id,name,Email,registrierung,betrag_eur
+EU-101,Lena Weber,LENA.WEBER@example.de,15.01.2024,180.00
+EU-102,Oskar Bauer,oskar.bauer@example.de,20.02.2024,65.50
+EU-103,Mia Fischer,mia.fischer@example.de,05.03.2024,300.00
+EU-104,Noah Wagner,noah.wagner@example.de,31.03.2024,55.20
+EU-105,Emma Koch,emma.koch@example.de,12.04.2024,999.99
+EU-106,Louis Richter,louis.richter@example.de,02.05.2024,40.00
+EU-107,Sofia Klein,,18.06.2024,250.10
+EU-108,Elias Wolf,elias.wolf@example.de,04.07.2024,12.75
+EU-109,Hannah Neumann,hannah.neumann@example.de,31.02.2024,70.00
+EU-110,Jonas Pohl,jonas.pohl@example.de,08.08.2024,110.40
+EU-111,Lea Martin,lea.martin@example.de,01.09.2024,vierzig
+EU-112,Lena Weber,lena.weber@example.de,10.10.2024,80.00

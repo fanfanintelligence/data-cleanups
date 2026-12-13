@@ -1,0 +1,13 @@
+id,name,email,signup_date,total_spent_usd
+US-001,Alice Smith,alice.smith@example.com,01/15/2024,250.00
+US-002,Bob Lee,bob.lee@example.com,02/20/2024,89.99
+US-003, Carol  Chen ,carol.chen@example.com,03/05/2024,410.50
+US-004,David Patel,david.patel@example.com,03/31/2024,75.25
+US-005,Eve Kim,eve.kim@example.com,04/12/2024,1200.00
+US-006,Frank Muller,frank.muller@example.com,05/02/2024,60.10
+US-007,Grace Santos,grace.santos@example.com,06/18/2024,320.75
+US-008,Henry Novak,henry.novak@example.com,07/04/2024,15.99
+US-009,Ivy Ali,ivy.ali@example.com,13/45/2024,88.00
+US-010,Jack Smith,jack.smith@bad-email,08/08/2024,120.00
+US-011,Karen White,karen.white@example.com,09/01/2024,n/a
+US-012,Alice Smith,ALICE.SMITH@example.com,10/10/2024,95.00

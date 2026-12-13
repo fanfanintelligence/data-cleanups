@@ -1,0 +1,25 @@
+customer_id,full_name,email,signup_date,spend_usd,source_file
+US-001,Alice Smith,alice.smith@example.com,2024-01-15,250.0,us
+US-002,Bob Lee,bob.lee@example.com,2024-02-20,89.99,us
+US-003,Carol Chen,carol.chen@example.com,2024-03-05,410.5,us
+AP-2009,Chloe Lim,chloe.lim@example.sg,2024-08-15,67.32,apac
+US-004,David Patel,david.patel@example.com,2024-03-31,75.25,us
+EU-108,Elias Wolf,elias.wolf@example.de,2024-07-04,13.77,eu
+EU-105,Emma Koch,emma.koch@example.de,2024-04-12,1079.99,eu
+US-005,Eve Kim,eve.kim@example.com,2024-04-12,1200.0,us
+US-006,Frank Muller,frank.muller@example.com,2024-05-02,60.1,us
+US-007,Grace Santos,grace.santos@example.com,2024-06-18,320.75,us
+US-008,Henry Novak,henry.novak@example.com,2024-07-04,15.99,us
+EU-110,Jonas Pohl,jonas.pohl@example.de,2024-08-08,119.23,eu
+EU-101,Lena Weber,lena.weber@example.de,2024-01-15,194.4,eu
+EU-106,Louis Richter,louis.richter@example.de,2024-05-02,43.2,eu
+EU-103,Mia Fischer,mia.fischer@example.de,2024-03-05,324.0,eu
+AP-2004,Min-Jun Park,minjun.park@example.kr,2024-03-28,36.72,apac
+EU-104,Noah Wagner,noah.wagner@example.de,2024-03-31,59.62,eu
+EU-102,Oskar Bauer,oskar.bauer@example.de,2024-02-20,70.74,eu
+AP-2003,Priya Sharma,priya.sharma@example.in,2024-03-02,598.4,apac
+AP-2010,Ravi Iyer,ravi.iyer@example.in,2024-09-09,306.0,apac
+AP-2005,Siti Rahman,siti.rahman@example.sg,2024-04-05,1020.0,apac
+AP-2006,Thanh Nguyen,thanhn@example.vn,2024-05-19,516.8,apac
+AP-2002,Wei Zhang,wei.zhang@example.cn,2024-02-14,81.6,apac
+AP-2001,Yuki Tanaka,yuki.tanaka@example.jp,2024-01-10,238.0,apac

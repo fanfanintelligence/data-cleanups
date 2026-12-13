@@ -1,0 +1,11 @@
+source_file,row_number,reason,raw
+us,10,unparseable signup_date (expected %m/%d/%Y),"{""customer_id"": ""US-009"", ""full_name"": ""Ivy Ali"", ""email"": ""ivy.ali@example.com"", ""signup_date"": ""13/45/2024"", ""spend_usd"": ""88.00""}"
+us,11,missing or invalid email,"{""customer_id"": ""US-010"", ""full_name"": ""Jack Smith"", ""email"": ""jack.smith@bad-email"", ""signup_date"": ""08/08/2024"", ""spend_usd"": ""120.00""}"
+us,12,non-numeric spend,"{""customer_id"": ""US-011"", ""full_name"": ""Karen White"", ""email"": ""karen.white@example.com"", ""signup_date"": ""09/01/2024"", ""spend_usd"": ""n/a""}"
+eu,8,missing or invalid email,"{""customer_id"": ""EU-107"", ""full_name"": ""Sofia Klein"", ""email"": """", ""signup_date"": ""18.06.2024"", ""spend_usd"": ""250.10""}"
+eu,10,unparseable signup_date (expected %d.%m.%Y),"{""customer_id"": ""EU-109"", ""full_name"": ""Hannah Neumann"", ""email"": ""hannah.neumann@example.de"", ""signup_date"": ""31.02.2024"", ""spend_usd"": ""70.00""}"
+eu,12,non-numeric spend,"{""customer_id"": ""EU-111"", ""full_name"": ""Lea Martin"", ""email"": ""lea.martin@example.de"", ""signup_date"": ""01.09.2024"", ""spend_usd"": ""vierzig""}"
+apac,9,missing or invalid email,"{""customer_id"": ""AP-2008"", ""full_name"": ""Aung Thura"", ""email"": ""aung.thura@"", ""signup_date"": ""2024-07-07"", ""spend_usd"": ""30000""}"
+us,,duplicate email (kept earliest signup),"{""customer_id"": ""US-012"", ""full_name"": ""Alice Smith"", ""email"": ""alice.smith@example.com"", ""signup_date"": ""2024-10-10"", ""spend_usd"": 95.0, ""source_file"": ""us""}"
+eu,,duplicate email (kept earliest signup),"{""customer_id"": ""EU-112"", ""full_name"": ""Lena Weber"", ""email"": ""lena.weber@example.de"", ""signup_date"": ""2024-10-10"", ""spend_usd"": 86.4, ""source_file"": ""eu""}"
+apac,,duplicate email (kept earliest signup),"{""customer_id"": ""AP-2007"", ""full_name"": ""Yuki Tanaka"", ""email"": ""yuki.tanaka@example.jp"", ""signup_date"": ""2024-06-01"", ""spend_usd"": 149.6, ""source_file"": ""apac""}"
