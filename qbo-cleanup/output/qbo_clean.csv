@@ -1,0 +1,240 @@
+Date,RefNo,Description,Amount,Account,Category,SubAccount
+2026-11-15,TXN00097,Starbucks,-396.53,Business Checking,Expenses,Meals & Entertainment
+2026-11-24,TXN00184,Pos Purchase,92.82,Business Checking,Expenses,Other Misc
+2026-10-12,TXN00197,Shell,391.48,Business Checking,Expenses,Travel
+2026-10-22,TXN00055,Aws Amazon,230.58,Business Checking,Expenses,Software
+2026-10-25,TXN00024,Wire In,483.17,Business Checking,Income,Sales
+2026-10-21,TXN00013,Aws Amazon,-453.31,Business Checking,Expenses,Software
+2026-11-26,TXN00136,Deposit Payment,460.9,Business Checking,Income,Sales
+2026-11-08,TXN00074,Quickbooks,-164.89,Business Checking,Expenses,Software
+2026-11-13,TXN00181,Misc Charge,895.21,Business Checking,Expenses,Other Misc
+2026-11-23,TXN00096,Aws Amazon,144.47,Business Checking,Expenses,Software
+2026-10-17,TXN00147,Uber,375.55,Business Checking,Expenses,Travel
+2026-11-06,TXN00125,Pos Purchase,897.28,Business Checking,Expenses,Other Misc
+2026-10-15,TXN00137,Misc Charge,488.41,Business Checking,Expenses,Other Misc
+2026-10-02,TXN00023,Starbucks,222.86,Business Checking,Expenses,Meals & Entertainment
+2026-10-23,TXN00002,Stripe Inc,587.7,Business Checking,Income,Sales
+2026-10-24,TXN00000,Quickbooks,253.33,Business Checking,Expenses,Software
+2026-10-19,TXN00001,Deposit Payment,384.35,Business Checking,Income,Sales
+2026-10-20,TXN00191,Misc Charge,836.74,Business Checking,Expenses,Other Misc
+2026-11-28,TXN00209,Misc Charge,874.11,Business Checking,Expenses,Other Misc
+2026-10-13,TXN00041,Quickbooks,-114.94,Business Checking,Expenses,Software
+2026-10-13,TXN00201,Aws Amazon,776.69,Business Checking,Expenses,Software
+2026-10-27,TXN00153,Starbucks,595.14,Business Checking,Expenses,Meals & Entertainment
+2026-10-25,TXN00004,Uber,308.24,Business Checking,Expenses,Travel
+2026-10-18,TXN00236,Shell,846.68,Business Checking,Expenses,Travel
+2026-11-12,TXN00187,Quickbooks,-787.26,Business Checking,Expenses,Software
+2026-11-03,TXN00217,Stripe Inc,302.08,Business Checking,Income,Sales
+2026-10-22,TXN00043,Starbucks,646.84,Business Checking,Expenses,Meals & Entertainment
+2026-11-17,TXN00228,Starbucks,-478.49,Business Credit Card,Expenses,Meals & Entertainment
+2026-11-09,TXN00100,Starbucks,-793.25,Business Checking,Expenses,Meals & Entertainment
+2026-11-05,TXN00219,Starbucks,-538.78,Business Checking,Expenses,Meals & Entertainment
+2026-10-21,TXN00156,Uber,584.54,Business Checking,Expenses,Travel
+2026-11-19,TXN00124,Stripe Inc,-43.89,Business Checking,Income,Sales
+2026-10-13,TXN00058,Uber,-785.97,Business Checking,Expenses,Travel
+2026-10-12,TXN00221,Aws Amazon,-283.51,Business Checking,Expenses,Software
+2026-10-22,TXN00018,Misc Charge,-650.88,Business Checking,Expenses,Other Misc
+2026-10-23,TXN00239,Pos Purchase,136.07,Business Checking,Expenses,Other Misc
+2026-10-20,TXN00148,Uber,784.79,Business Checking,Expenses,Travel
+2026-11-04,TXN00133,Quickbooks,585.76,Business Credit Card,Expenses,Software
+2026-10-18,TXN00045,Quickbooks,198.13,Business Credit Card,Expenses,Software
+2026-11-12,TXN00905,Quickbooks,594.14,Business Checking,Expenses,Software
+2026-11-04,TXN00152,Misc Charge,219.59,Business Credit Card,Expenses,Other Misc
+2026-10-07,TXN00033,Shell,486.37,Business Checking,Expenses,Travel
+2026-10-27,TXN00168,Pos Purchase,-444.5,Business Checking,Expenses,Other Misc
+2026-11-04,TXN00107,Misc Charge,750.7,Business Checking,Expenses,Other Misc
+2026-10-26,TXN00158,Shell,-489.15,Business Checking,Expenses,Travel
+2026-11-04,TXN00027,Deposit Payment,229.13,Business Checking,Income,Sales
+2026-11-15,TXN00122,Starbucks,79.75,Business Checking,Expenses,Meals & Entertainment
+2026-10-10,TXN00230,Quickbooks,82.82,Business Checking,Expenses,Software
+2026-11-15,TXN00077,Uber,239.2,Business Checking,Expenses,Travel
+2026-10-15,TXN00072,Wire In,-377.68,Business Checking,Income,Sales
+2026-10-20,TXN00144,Misc Charge,-69.03,Business Checking,Expenses,Other Misc
+2026-10-23,TXN00049,Starbucks,313.85,Business Credit Card,Expenses,Meals & Entertainment
+2026-10-27,TXN00053,Uber,337.34,Business Checking,Expenses,Travel
+2026-10-11,TXN00146,Stripe Inc,718.16,Business Checking,Income,Sales
+2026-11-25,TXN00076,Pos Purchase,-803.15,Business Checking,Expenses,Other Misc
+2026-11-02,TXN00140,Uber,-120.61,Business Checking,Expenses,Travel
+2026-10-14,TXN00116,Uber,409.85,Business Checking,Expenses,Travel
+2026-11-26,TXN00213,Stripe Inc,517.92,Business Checking,Income,Sales
+2026-11-26,TXN00118,Shell,713.79,Business Credit Card,Expenses,Travel
+2026-11-12,TXN00126,Quickbooks,372.25,Business Checking,Expenses,Software
+2026-11-01,TXN00123,Aws Amazon,-89.46,Business Credit Card,Expenses,Software
+2026-11-15,TXN00194,Misc Charge,312.08,Business Checking,Expenses,Other Misc
+2026-11-18,TXN00052,Uber,637.46,Business Checking,Expenses,Travel
+2026-11-21,TXN00130,Aws Amazon,402.3,Business Checking,Expenses,Software
+2026-11-01,TXN00061,Misc Charge,110.88,Business Credit Card,Expenses,Other Misc
+2026-11-09,TXN00050,Deposit Payment,815.56,Business Checking,Income,Sales
+2026-11-22,TXN00150,Deposit Payment,495.57,Business Checking,Income,Sales
+2026-11-14,TXN00104,Misc Charge,897.0,Business Checking,Expenses,Other Misc
+2026-11-26,TXN00160,Starbucks,-110.73,Business Checking,Expenses,Meals & Entertainment
+2026-11-08,TXN00189,Uber,763.77,Business Checking,Expenses,Travel
+2026-11-10,TXN00059,Wire In,739.92,Business Checking,Income,Sales
+2026-11-28,TXN00143,Quickbooks,609.53,Business Credit Card,Expenses,Software
+2026-10-15,TXN00225,Aws Amazon,-552.65,Business Checking,Expenses,Software
+2026-11-13,TXN00904,Quickbooks,315.56,Business Checking,Expenses,Software
+2026-10-03,TXN00142,Misc Charge,426.79,Business Checking,Expenses,Other Misc
+2026-10-25,TXN00003,Starbucks,726.79,Business Checking,Expenses,Meals & Entertainment
+2026-11-11,TXN00138,Wire In,783.68,Business Checking,Income,Sales
+2026-11-22,TXN00227,Shell,-852.84,Business Checking,Expenses,Travel
+2026-11-04,TXN00119,Shell,493.75,Business Credit Card,Expenses,Travel
+2026-10-27,TXN00231,Wire In,-398.23,Business Credit Card,Income,Sales
+2026-10-02,TXN00120,Uber,156.0,Business Checking,Expenses,Travel
+2026-10-01,TXN00028,Shell,71.33,Business Checking,Expenses,Travel
+2026-10-24,TXN00065,Aws Amazon,810.84,Business Checking,Expenses,Software
+2026-10-05,TXN00195,Quickbooks,148.41,Business Checking,Expenses,Software
+2026-10-15,TXN00149,Uber,577.01,Business Checking,Expenses,Travel
+2026-10-07,TXN00081,Pos Purchase,-750.94,Business Checking,Expenses,Other Misc
+2026-10-20,TXN00178,Misc Charge,46.68,Business Credit Card,Expenses,Other Misc
+2026-11-08,TXN00105,Starbucks,115.63,Business Checking,Expenses,Meals & Entertainment
+2026-10-15,TXN00128,Misc Charge,86.55,Business Credit Card,Expenses,Other Misc
+2026-11-15,TXN00212,Quickbooks,-525.65,Business Checking,Expenses,Software
+2026-11-14,TXN00038,Pos Purchase,629.36,Business Checking,Expenses,Other Misc
+2026-10-13,TXN00037,Stripe Inc,9.92,Business Credit Card,Income,Sales
+2026-10-11,TXN00218,Starbucks,80.7,Business Credit Card,Expenses,Meals & Entertainment
+2026-10-03,TXN00172,Uber,748.2,Business Checking,Expenses,Travel
+2026-11-23,TXN00151,Starbucks,-231.09,Business Checking,Expenses,Meals & Entertainment
+2026-10-01,TXN00175,Stripe Inc,-327.55,Business Checking,Income,Sales
+2026-11-11,TXN00044,Starbucks,-836.68,Business Checking,Expenses,Meals & Entertainment
+2026-10-03,TXN00085,Wire In,-581.33,Business Checking,Income,Sales
+2026-10-20,TXN00164,Misc Charge,-796.74,Business Checking,Expenses,Other Misc
+2026-10-08,TXN00222,Wire In,899.98,Business Credit Card,Income,Sales
+2026-11-25,TXN00087,Pos Purchase,856.47,Business Checking,Expenses,Other Misc
+2026-10-22,TXN00223,Quickbooks,-308.39,Business Checking,Expenses,Software
+2026-10-08,TXN00056,Wire In,-779.23,Business Checking,Income,Sales
+2026-10-06,TXN00224,Wire In,-169.31,Business Checking,Income,Sales
+2026-11-13,TXN00906,Shell,696.18,Business Checking,Expenses,Travel
+2026-11-26,TXN00057,Aws Amazon,-605.56,Business Checking,Expenses,Software
+2026-11-02,TXN00229,Uber,-579.93,Business Checking,Expenses,Travel
+2026-10-28,TXN00182,Quickbooks,-592.0,Business Checking,Expenses,Software
+2026-10-18,TXN00174,Uber,231.58,Business Checking,Expenses,Travel
+2026-11-12,TXN00015,Wire In,203.63,Business Checking,Income,Sales
+2026-10-09,TXN00025,Pos Purchase,-478.69,Business Credit Card,Expenses,Other Misc
+2026-10-04,TXN00062,Starbucks,540.14,Business Checking,Expenses,Meals & Entertainment
+2026-10-12,TXN00088,Stripe Inc,208.01,Business Credit Card,Income,Sales
+2026-11-18,TXN00162,Stripe Inc,118.24,Business Checking,Income,Sales
+2026-10-05,TXN00200,Wire In,347.15,Business Credit Card,Income,Sales
+2026-11-12,TXN00054,Stripe Inc,-809.89,Business Credit Card,Income,Sales
+2026-10-17,TXN00206,Quickbooks,-462.88,Business Checking,Expenses,Software
+2026-11-23,TXN00066,Aws Amazon,271.72,Business Checking,Expenses,Software
+2026-10-20,TXN00067,Pos Purchase,515.64,Business Checking,Expenses,Other Misc
+2026-10-24,TXN00030,Pos Purchase,842.48,Business Checking,Expenses,Other Misc
+2026-11-01,TXN00099,Misc Charge,448.92,Business Checking,Expenses,Other Misc
+2026-10-13,TXN00203,Starbucks,26.6,Business Credit Card,Expenses,Meals & Entertainment
+2026-10-13,TXN00205,Misc Charge,784.51,Business Checking,Expenses,Other Misc
+2026-11-08,TXN00233,Quickbooks,-33.14,Business Credit Card,Expenses,Software
+2026-10-18,TXN00006,Misc Charge,269.52,Business Checking,Expenses,Other Misc
+2026-11-03,TXN00029,Stripe Inc,466.63,Business Checking,Income,Sales
+2026-10-13,TXN00063,Wire In,810.36,Business Checking,Income,Sales
+2026-11-08,TXN00071,Shell,727.45,Business Checking,Expenses,Travel
+2026-10-28,TXN00902,Aws Amazon,234.26,Business Checking,Expenses,Software
+2026-10-05,TXN00234,Aws Amazon,-42.17,Business Checking,Expenses,Software
+2026-11-01,TXN00900,Misc Charge,787.01,Business Checking,Expenses,Other Misc
+2026-10-13,TXN00135,Wire In,-178.02,Business Checking,Income,Sales
+2026-10-21,TXN00035,Quickbooks,-899.36,Business Credit Card,Expenses,Software
+2026-11-20,TXN00188,Stripe Inc,286.7,Business Checking,Income,Sales
+2026-11-28,TXN00179,Stripe Inc,366.24,Business Checking,Income,Sales
+2026-10-28,TXN00095,Aws Amazon,382.69,Business Checking,Expenses,Software
+2026-11-12,TXN00216,Uber,826.8,Business Checking,Expenses,Travel
+2026-11-22,TXN00115,Shell,80.42,Business Checking,Expenses,Travel
+2026-10-24,TXN00039,Stripe Inc,287.74,Business Checking,Income,Sales
+2026-10-09,TXN00159,Starbucks,-823.33,Business Credit Card,Expenses,Meals & Entertainment
+2026-10-25,TXN00145,Deposit Payment,573.3,Business Checking,Income,Sales
+2026-11-26,TXN00210,Deposit Payment,253.01,Business Checking,Income,Sales
+2026-11-04,TXN00092,Uber,-524.19,Business Checking,Expenses,Travel
+2026-11-16,TXN00166,Stripe Inc,111.58,Business Checking,Income,Sales
+2026-11-09,TXN00060,Misc Charge,779.0,Business Checking,Expenses,Other Misc
+2026-10-02,TXN00032,Stripe Inc,367.14,Business Credit Card,Income,Sales
+2026-11-09,TXN00008,Quickbooks,-412.44,Business Checking,Expenses,Software
+2026-11-02,TXN00211,Misc Charge,58.75,Business Credit Card,Expenses,Other Misc
+2026-10-21,TXN00155,Aws Amazon,177.6,Business Checking,Expenses,Software
+2026-10-14,TXN00036,Shell,441.19,Business Checking,Expenses,Travel
+2026-10-25,TXN00007,Stripe Inc,266.13,Business Checking,Income,Sales
+2026-10-02,TXN00040,Deposit Payment,-865.01,Business Checking,Income,Sales
+2026-11-15,TXN00235,Uber,-556.89,Business Checking,Expenses,Travel
+2026-11-23,TXN00093,Wire In,184.91,Business Checking,Income,Sales
+2026-10-13,TXN00103,Starbucks,625.07,Business Checking,Expenses,Meals & Entertainment
+2026-11-06,TXN00019,Starbucks,-412.72,Business Credit Card,Expenses,Meals & Entertainment
+2026-11-05,TXN00014,Uber,227.99,Business Checking,Expenses,Travel
+2026-11-27,TXN00163,Starbucks,577.59,Business Checking,Expenses,Meals & Entertainment
+2026-10-10,TXN00070,Uber,467.78,Business Checking,Expenses,Travel
+2026-10-02,TXN00214,Misc Charge,-409.87,Business Checking,Expenses,Other Misc
+2026-10-03,TXN00157,Aws Amazon,819.39,Business Checking,Expenses,Software
+2026-11-22,TXN00090,Uber,-110.04,Business Checking,Expenses,Travel
+2026-10-04,TXN00238,Pos Purchase,754.33,Business Checking,Expenses,Other Misc
+2026-11-03,TXN00185,Uber,89.37,Business Checking,Expenses,Travel
+2026-10-25,TXN00903,Uber,326.53,Business Checking,Expenses,Travel
+2026-11-15,TXN00113,Shell,818.39,Business Checking,Expenses,Travel
+2026-10-09,TXN00176,Stripe Inc,-54.74,Business Checking,Income,Sales
+2026-10-14,TXN00042,Stripe Inc,594.38,Business Checking,Income,Sales
+2026-11-04,TXN00109,Uber,786.47,Business Checking,Expenses,Travel
+2026-11-22,TXN00196,Starbucks,386.22,Business Checking,Expenses,Meals & Entertainment
+2026-11-19,TXN00114,Deposit Payment,-561.96,Business Checking,Income,Sales
+2026-11-21,TXN00078,Pos Purchase,221.41,Business Checking,Expenses,Other Misc
+2026-10-05,TXN00193,Deposit Payment,668.94,Business Checking,Income,Sales
+2026-10-15,TXN00169,Aws Amazon,404.67,Business Checking,Expenses,Software
+2026-10-16,TXN00083,Pos Purchase,203.72,Business Checking,Expenses,Other Misc
+2026-11-13,TXN00026,Shell,895.67,Business Checking,Expenses,Travel
+2026-11-16,TXN00082,Stripe Inc,13.26,Business Checking,Income,Sales
+2026-11-02,TXN00232,Stripe Inc,361.64,Business Checking,Income,Sales
+2026-11-27,TXN00154,Stripe Inc,814.51,Business Checking,Income,Sales
+2026-11-06,TXN00110,Misc Charge,-869.22,Business Checking,Expenses,Other Misc
+2026-10-17,TXN00020,Starbucks,-822.06,Business Checking,Expenses,Meals & Entertainment
+2026-10-09,TXN00108,Stripe Inc,48.6,Business Checking,Income,Sales
+2026-10-18,TXN00186,Aws Amazon,-61.5,Business Checking,Expenses,Software
+2026-11-20,TXN00907,Stripe Inc,682.96,Business Checking,Income,Sales
+2026-10-10,TXN00132,Shell,499.35,Business Checking,Expenses,Travel
+2026-10-08,TXN00215,Uber,-639.2,Business Checking,Expenses,Travel
+2026-11-15,TXN00177,Quickbooks,701.99,Business Checking,Expenses,Software
+2026-11-14,TXN00127,Uber,626.76,Business Credit Card,Expenses,Travel
+2026-10-22,TXN00047,Starbucks,736.86,Business Checking,Expenses,Meals & Entertainment
+2026-11-11,TXN00086,Starbucks,196.8,Business Checking,Expenses,Meals & Entertainment
+2026-10-09,TXN00098,Shell,794.42,Business Checking,Expenses,Travel
+2026-11-03,TXN00112,Uber,894.57,Business Checking,Expenses,Travel
+2026-11-19,TXN00190,Quickbooks,209.73,Business Checking,Expenses,Software
+2026-11-21,TXN00102,Shell,642.96,Business Checking,Expenses,Travel
+2026-11-16,TXN00111,Quickbooks,74.08,Business Checking,Expenses,Software
+2026-10-12,TXN00094,Quickbooks,483.21,Business Checking,Expenses,Software
+2026-11-03,TXN00204,Deposit Payment,397.55,Business Checking,Income,Sales
+2026-10-04,TXN00031,Pos Purchase,94.46,Business Checking,Expenses,Other Misc
+2026-11-22,TXN00069,Pos Purchase,-198.62,Business Credit Card,Expenses,Other Misc
+2026-10-27,TXN00084,Wire In,-424.91,Business Checking,Income,Sales
+2026-11-12,TXN00167,Pos Purchase,606.07,Business Checking,Expenses,Other Misc
+2026-11-09,TXN00012,Aws Amazon,-67.04,Business Checking,Expenses,Software
+2026-10-25,TXN00199,Shell,235.92,Business Checking,Expenses,Travel
+2026-11-27,TXN00220,Deposit Payment,121.99,Business Checking,Income,Sales
+2026-11-06,TXN00091,Starbucks,-548.46,Business Checking,Expenses,Meals & Entertainment
+2026-10-05,TXN00073,Deposit Payment,-593.2,Business Credit Card,Income,Sales
+2026-11-04,TXN00048,Uber,-801.62,Business Checking,Expenses,Travel
+2026-11-23,TXN00165,Quickbooks,277.55,Business Checking,Expenses,Software
+2026-11-12,TXN00192,Starbucks,-13.45,Business Checking,Expenses,Meals & Entertainment
+2026-10-22,TXN00901,Deposit Payment,575.02,Business Checking,Income,Sales
+2026-10-12,TXN00064,Stripe Inc,-392.72,Business Credit Card,Income,Sales
+2026-11-04,TXN00121,Starbucks,426.08,Business Checking,Expenses,Meals & Entertainment
+2026-10-11,TXN00139,Pos Purchase,672.28,Business Checking,Expenses,Other Misc
+2026-10-25,TXN00208,Quickbooks,568.13,Business Checking,Expenses,Software
+2026-10-03,TXN00101,Stripe Inc,223.29,Business Checking,Income,Sales
+2026-11-15,TXN00131,Uber,793.72,Business Checking,Expenses,Travel
+2026-11-11,TXN00079,Starbucks,804.58,Business Checking,Expenses,Meals & Entertainment
+2026-10-23,TXN00080,Pos Purchase,198.85,Business Checking,Expenses,Other Misc
+2026-10-06,TXN00010,Uber,420.34,Business Credit Card,Expenses,Travel
+2026-10-10,TXN00226,Shell,-869.31,Business Credit Card,Expenses,Travel
+2026-11-19,TXN00202,Quickbooks,390.92,Business Checking,Expenses,Software
+2026-10-22,TXN00011,Deposit Payment,297.26,Business Checking,Income,Sales
+2026-10-01,TXN00051,Starbucks,305.53,Business Credit Card,Expenses,Meals & Entertainment
+2026-10-28,TXN00075,Stripe Inc,116.25,Business Checking,Income,Sales
+2026-10-22,TXN00009,Aws Amazon,-246.14,Business Checking,Expenses,Software
+2026-11-23,TXN00117,Shell,-260.18,Business Checking,Expenses,Travel
+2026-11-02,TXN00198,Deposit Payment,204.7,Business Checking,Income,Sales
+2026-11-15,TXN00183,Shell,800.18,Business Credit Card,Expenses,Travel
+2026-10-05,TXN00016,Stripe Inc,-567.68,Business Checking,Income,Sales
+2026-10-28,TXN00034,Pos Purchase,-831.55,Business Credit Card,Expenses,Other Misc
+2026-10-04,TXN00207,Uber,138.63,Business Checking,Expenses,Travel
+2026-10-12,TXN00046,Quickbooks,262.21,Business Checking,Expenses,Software
+2026-11-28,TXN00161,Shell,725.69,Business Checking,Expenses,Travel
+2026-10-10,TXN00237,Starbucks,116.69,Business Checking,Expenses,Meals & Entertainment
+2026-10-08,TXN00089,Stripe Inc,185.83,Business Checking,Income,Sales
+2026-11-25,TXN00173,Shell,-139.62,Business Checking,Expenses,Travel
+2026-10-03,TXN00180,Wire In,295.32,Business Checking,Income,Sales
+2026-10-20,TXN00022,Deposit Payment,297.15,Business Checking,Income,Sales
+2026-10-14,TXN00068,Starbucks,708.9,Business Checking,Expenses,Meals & Entertainment

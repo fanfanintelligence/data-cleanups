@@ -1,0 +1,12 @@
+{
+  "input_rows": 262,
+  "exact_duplicate_pairs": 14,
+  "near_duplicate_pairs": 87,
+  "rows_removed": 23,
+  "rows_kept": 239,
+  "transactions_categorized": 239,
+  "still_uncategorized": 0,
+  "statement_lines_matched": 140,
+  "transactions_unmatched": 99,
+  "statement_lines_unmatched": 13
+}
